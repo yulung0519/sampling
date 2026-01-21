@@ -62,7 +62,7 @@ Your 5-10 question survey:
 2. On a scale from 1 (extremely dissatisfied) to 10 (extremely satisfied), how satisfied are you with "name of the party"?
 3.  Which of the priorities suggested by "name of the party" are important to you?
 4. Do you have any suggestions for how to make Canada better that are important to you?
-5. What qualities are you looking for in a party leader in this election? ion? 
+5. What qualities are you looking for in a party leader in this election? 
 6. write your question here... (optional)
 7. write your question here... (optional)
 8. write your question here... (optional)
